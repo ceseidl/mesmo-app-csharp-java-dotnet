@@ -1,0 +1,5 @@
+  Failed TasksTests.Empty_title_returns_400
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   Created
+Failed!  - Failed:     1, Passed:     3, Skipped:     0, Total:     4, Duration: 1 s - TasksApi.Tests.dll (net10.0)

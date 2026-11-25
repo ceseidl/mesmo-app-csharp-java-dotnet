@@ -1,0 +1,13 @@
+$ curl -X POST /tasks  {"title":"Write the script"}
+HTTP/1.1 201 
+{"id":1,"title":"Write the script","done":false}
+$ curl -X POST /tasks  {"title":""}
+HTTP/1.1 400 
+{"error":"title is required"}
+$ curl -X PUT /tasks/1/done
+HTTP/1.1 200 
+{"id":1,"title":"Write the script","done":true}
+$ curl -X PUT /tasks/99/done
+HTTP/1.1 404 
+$ curl /tasks
+[{"id":1,"title":"Write the script","done":true}]

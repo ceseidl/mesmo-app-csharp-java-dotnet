@@ -1,0 +1,6 @@
+The template "xUnit Test Project" was created successfully.
+
+Processing post-creation actions...
+  Determining projects to restore...
+
+

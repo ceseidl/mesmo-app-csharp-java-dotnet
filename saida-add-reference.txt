@@ -1,0 +1,1 @@
+Reference `..\TasksApi\TasksApi.csproj` added to the project.

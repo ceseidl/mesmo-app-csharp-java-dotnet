@@ -1,0 +1,9 @@
+           Status = 201
+[ERROR] Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 6.566 s <<< FAILURE!
+[ERROR] demo.TasksApiTests.emptyTitleReturns400 -- Time elapsed: 0.014 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<201>
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$0(StatusResultMatchers.java:600)
+	at demo.TasksApiTests.emptyTitleReturns400(TasksApiTests.java:34)
+[ERROR]   TasksApiTests.emptyTitleReturns400:34 Status expected:<400> but was:<201>
+[ERROR] Tests run: 4, Failures: 1, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE

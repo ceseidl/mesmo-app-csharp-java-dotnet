@@ -1,0 +1,9 @@
+The template "ASP.NET Core Empty" was created successfully.
+
+Processing post-creation actions...
+Restoring <project>TasksApi.csproj:
+  Determining projects to restore...
+  Restored <project>TasksApi.csproj (in 278 ms).
+Restore succeeded.
+
+
